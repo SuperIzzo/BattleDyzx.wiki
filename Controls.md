@@ -1,1 +1,1 @@
-TODO
+Draft [Design controls #5](https://github.com/SuperIzzo/BattleDyzx/issues/5)
