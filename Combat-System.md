@@ -6,4 +6,4 @@ Damage is expressed in two ways - RPM reduction and knockback. And there are two
 
 Every collision is a "hit" and everyone involved take damage. But there are good ways and bad ways to hit. The mechanics of hitting are dependent on a few variables:
 
-[[images/dyzk-hit-vectors.png]]
+[[/images/dyzk-hit-vectors.png|Dyzk Hit Vectors]]
