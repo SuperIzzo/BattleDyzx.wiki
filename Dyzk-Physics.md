@@ -12,7 +12,7 @@ Derived physical properties:
 Dynamic properties:
 * Acceleration
 * Velocity
-* Angular Velocity
+* Angular velocity (and spin)
 * Position
 * Axial rotation
 * Normal vector
