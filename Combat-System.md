@@ -17,4 +17,4 @@ Every collision is a "hit" and everyone involved take damage. But there are good
 * RPM and spin direction (i.e. angular velocity)
 * Spikiness (or saw factor)
 
-An example (complicated) model can be found [[https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua|here]].
+An example (complicated) model can be found [[here|https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua]].
