@@ -12,6 +12,8 @@ This milestone will however include:
 
 # [[Game Flow]]
 
+# [[Controls]]
+
 # [[Combat System]]
 
 # [[Ability System]]
