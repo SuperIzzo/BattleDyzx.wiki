@@ -13,4 +13,7 @@ Dynamic properties:
 * Acceleration
 * Velocity
 * Angular Velocity
-* Control
+* Position
+* Axial rotation
+* Normal vector
+* Control vector
