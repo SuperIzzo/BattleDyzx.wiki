@@ -7,3 +7,4 @@ Primary physical properties:
 Derived physical properties
 * Max speed - ligher dyzx move faster
 * RPM - smaller radius spins faster, mass also has effect
+* Precession rate - disbalance causes the dyzk to lose RPM faster over time
