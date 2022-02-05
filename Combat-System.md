@@ -35,8 +35,8 @@ The rules that govern knockback are as follows:
 * Knockback is affected by the multiplied saw factor (spikier dyzx means more knockback, both need to be spiky)
 * Disbalanced dyzx apply more knockback but also receive more knockback
 * Knockback depends on the angle between the two dyzx motion vectors and the hit normal
- - hitting head on is a direct strike - it applies most knockback
- - hitting the tangent of a dyzk is a slash - minimal knockack (higher RPM damage)
+  * hitting head on is a direct strike - it applies most knockback
+  * hitting the tangent of a dyzk is a slash - minimal knockack (higher RPM damage)
 
 
 
