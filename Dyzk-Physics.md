@@ -1,5 +1,9 @@
-Physical properties:
+Primary physical properties:
 * Max radius - the distance from the center to the farthest point of the dyzk
 * Mass - a measurement of how heavy the dyzk is (the more matter the more mass)
 * Saw factor - a measurement of how smooth of a circle the dyzk is, the more jagged the higher
 * Balance - how off is the center of the mass from the center of the dyzk (center of the image)
+
+Derived physical properties
+* Max speed - ligher dyzx move faster
+* RPM - smaller radius spins faster, mass also has effect
