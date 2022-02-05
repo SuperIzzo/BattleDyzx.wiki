@@ -5,7 +5,8 @@ In a nutshell, the faster you smash into someone the more damage, the heavier yo
 Damage is expressed in two ways - RPM reduction and knockback. And there are two ways to defeat an opponent respectively - stop them from spinning or knock them out of the arena.
 
 Every collision is a "hit" and everyone involved take damage. But there are good ways and bad ways to hit. The mechanics of hitting are dependent on a few quantities:
-[[/images/dyzk-hit-vectors.png|Dyzk Hit Vectors|width=100px]]
+
+[[/images/dyzk-hit-vectors.png|Dyzk Hit Vectors|width=200px]]
 
 * Movement direction
 * Control direction
