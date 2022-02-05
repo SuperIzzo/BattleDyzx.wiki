@@ -10,6 +10,8 @@ This milestone will however include:
 * things that make battles flashier like sparks, camera shake, force feedback, vfx and dynamic camera movement
 * basic UI that supports the entire game flow and gets the job done - title, dyzk/arena select, HUD, "pause", game over
 
+# [[Game Flow]]
+
 # [[Combat System]]
 
 # [[Ability System]]
