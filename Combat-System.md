@@ -14,7 +14,7 @@ Every collision is a "hit" and everyone involved take damage. But there are good
 * Dyzk weight ratio
 * Speed
 * Dyzk balance
-* RPM (i.e. angular velocity)
+* RPM and spin direction (i.e. angular velocity)
 * Spikiness (or saw factor)
 
 An example (complicated) model can be found [https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua|here].
