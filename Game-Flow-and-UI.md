@@ -21,6 +21,8 @@ This menu supports up to 4 players (at least 1 human and at least 2 players tota
 
 All players get assigned to random initially.
 
+[[/images/dyzk-select-mock.png|Dyzk Select Screen Mock]]
+
 ### Examples
 <details><summary><i>Super Smash Brothers</i></summary>
 [[https://static.wikia.nocookie.net/ssb/images/8/8a/Character_select_screen.png|Smash Character Select|width=600px]]
