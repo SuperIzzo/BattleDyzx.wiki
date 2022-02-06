@@ -17,6 +17,8 @@ Match setup consists of two stages - dyzk select and arena select.
 
 This menu supports up to 4 players (at least 1 human and at least 2 players total). The selection of dyzx will be from the available data with an extra option to select a random dyzk. The menu also allows players to add and remove AI. When human players join AIs get automatically removed.
 
+All players get assigned to random initially.
+
 ## Arena Select
 
-This menu allows 
+This menu allows selecting an arena from the list of available ones, it is only necessary for one player to choose in doing so the game automatically resumes to battle. Default option is "random".
