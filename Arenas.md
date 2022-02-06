@@ -1,5 +1,9 @@
 # Arenas
 
+## Cyclone
+
+4 spiralling ways lead to the center of the arena which is the main battleground. The 4 spiral ways act as walls making it harder for players to get knocked out. This is a good arena for beginners.
+
 ## 8-Bump Pool
 
 A pool with 8 symmetrical arranged in a circle bumps. Beginner friendly.
