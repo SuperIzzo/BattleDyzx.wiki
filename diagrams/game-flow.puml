@@ -1,0 +1,19 @@
+@startuml
+hide empty description
+
+[*] -> Title
+Title -> Dyzk_Select : "Battle"
+Dyzk_Select -> Arena_Select : "Next"
+Dyzk_Select -> Title : "Back to Title"
+Arena_Select -> Battle : "Start"
+Arena_Select -> Dyzk_Select : "Back"
+Battle -> Victory_Screen : Win/Lose
+Victory_Screen -> Dyzk_Select : "Rematch"
+Victory_Screen -> Title : "Back to Title"
+Title --> [*] : "Quit"
+
+Battle --> Pause_Menu : [Start]
+Pause_Menu -> Dyzk_Select : "Restart"
+Pause_Menu -> Battle : "Resume"
+
+@enduml

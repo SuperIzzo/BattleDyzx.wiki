@@ -4,6 +4,8 @@ Title Screen -> Match Setup -> Battle
 
 Pause Menu
 
+[[/diagrams/game-flow.png|Game Flow]]
+
 # Title Screen
 
 The title screen area (main menu) is simple as we don't have much going on right now.
