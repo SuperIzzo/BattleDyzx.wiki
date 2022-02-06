@@ -9,6 +9,10 @@ Pause Menu
 The title screen area (main menu) is simple as we don't have much going on right now.
 Obviously it has the option to Play or "Battle" which leads into the match setup and then the game, a few other things that can find home here is information - short instructional on how to play and what the controls are (this information should also be available in the pause menu, but it's not as easily accessible there during an online game).
 
+## Help
+
+
+
 # Match Setup
 
 Match setup consists of two stages - dyzk select and arena select.
