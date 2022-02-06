@@ -18,4 +18,4 @@ Dynamic properties:
 * Normal vector
 * Control vector
 
-For simplicity we dyzx collision shape is an axis aligned cylinder using their position and max radius and some minimal depth, in some cases they are treated as straight out circles (when depth doesn't matter).
+For simplicity dyzx collision shape is an axis aligned cylinder using their position and max radius and some minimal depth, in some cases they are treated as straight out circles (when depth doesn't matter).
