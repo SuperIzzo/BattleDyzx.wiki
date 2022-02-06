@@ -21,9 +21,30 @@ This menu supports up to 4 players (at least 1 human and at least 2 players tota
 
 All players get assigned to random initially.
 
+### Examples
+<details><summary><i>Super Smash Brothers</i></summary>
+[[https://static.wikia.nocookie.net/ssb/images/8/8a/Character_select_screen.png|Smash Character Select|width=600px]]
+</details>
+<details><summary><i>Marvel Ultimate Alliance 3</i></summary>
+[[https://cdn.mos.cms.futurecdn.net/JU6Qppc2DntnhGjeuzEv7K.jpg|Marvel Ultimate Alliance 3 Character Select|width=600px]]
+</details>
+
 ## Arena Select
 
 This menu allows selecting an arena from the list of available ones, it is only necessary for one player to choose in doing so the game automatically resumes to battle. Default option is "random".
+
+### Examples
+<details><summary><i>Marvel vs Capcom Infinite</i></summary>
+[[https://presstartoplay.com/wp-content/uploads/2017/11/MvCI-stage-select.jpg|Marvel Vs Capcom Infinite Stage Select|width=600px]]
+</details>
+
+<details><summary><i>Street Fighter V</i></summary>
+[[https://assets.vg247.com/current//2018/01/street_fighter_5_arcade_edition_stages.jpg|Street Fighter V Stage Select|width=600px]]
+</details>
+
+<details><summary><i>Tekken 7</i></summary>
+[[https://geekout.ph/images/PixelKings/tekken_7_season_2_stage_select_screen.jpg|Tekken 7 Stage Select|width=600px]]
+</details>
 
 # Battle
 
