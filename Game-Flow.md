@@ -22,3 +22,11 @@ All players get assigned to random initially.
 ## Arena Select
 
 This menu allows selecting an arena from the list of available ones, it is only necessary for one player to choose in doing so the game automatically resumes to battle. Default option is "random".
+
+# Battle
+
+## HUD
+
+## Pause Menu
+
+## Victory Screen
