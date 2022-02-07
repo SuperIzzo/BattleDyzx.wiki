@@ -54,6 +54,8 @@ This menu allows selecting an arena from the list of available ones, it is only 
 
 ## HUD
 
+[[/images/hud-mock.png|HUD Mock]]
+
 ## Pause Menu
 
 ## Victory Screen
