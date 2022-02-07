@@ -35,6 +35,8 @@ All players get assigned to random initially.
 
 This menu allows selecting an arena from the list of available ones, it is only necessary for one player to choose in doing so the game automatically resumes to battle. Default option is "random".
 
+[[/images/arena-select-mock.png|Arena Select Screen Mock]]
+
 ### Examples
 <details><summary><i>Marvel vs Capcom Infinite</i></summary>
 [[https://presstartoplay.com/wp-content/uploads/2017/11/MvCI-stage-select.jpg|Marvel Vs Capcom Infinite Stage Select|width=600px]]
