@@ -54,6 +54,16 @@ This menu allows selecting an arena from the list of available ones, it is only 
 
 ## HUD
 
+The HUD 2 pieces of HUD we need for free-to-all are the meter widget and a player arrow only.
+The RPM meter widget shows:
+* The player's dyzk (non-spinning?)
+* Player Id (P1/P2/CPU/etc...)
+* The current RPM
+* Recent damage to the RPM (in the form of particles and/or flashing)
+
+The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
+
+
 [[/images/hud-mock.png|HUD Mock]]
 
 ## Pause Menu
