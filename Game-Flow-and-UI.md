@@ -79,6 +79,10 @@ The player arrow indicate which player controls which dyzk on the screen (or in 
 
 Pause menu should pause the game in single player. It is needed in M1 so players can cancel a match and not have to wait for it to complete. The pause menu can optionally contain the help menu so player can refresh on mechanics or look up relevant information (such as controls).
 
-## Victory Screen
+## Victory
 
+### Determining the winner
+There may be multiple modes in the future, but for one we have - free for all elimination. Players have 1 life, they are eliminated when either their RPM reaches 0 or get knocked out of the arena. The game ends when only one dyzk remains spinning in the arena. If all human players are eliminated and only CPU are left in the ring we allow players to skip to the results (holding start) in which case we use a heuristic to determine the ranking of CPU (e.g. RPM left).
+
+### Victory Screen
 The victory screens comes at the end once a winner has been determined or all human players have been eliminated*. The victory screen shows the ranking of each player along with various stats such as amount of damage dealt, highest combo, etc...
