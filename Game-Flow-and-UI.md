@@ -9,7 +9,7 @@ Obviously it has the option to Play or "Battle" which leads into the match setup
 
 ## Help
 
-
+At the very least a pop-up explaining the rules and controls. An extension of that idea would be a multi-page tutorial popup with animations. A strategy guide, etc... etc... (I'm leaving the contents of this one for later).
 
 # Match Setup
 
@@ -77,4 +77,8 @@ The player arrow indicate which player controls which dyzk on the screen (or in 
 
 ## Pause Menu
 
+Pause menu should pause the game in single player. It is needed in M1 so players can cancel a match and not have to wait for it to complete. The pause menu can optionally contain the help menu so player can refresh on mechanics or look up relevant information (such as controls).
+
 ## Victory Screen
+
+The victory screens comes at the end once a winner has been determined or all human players have been eliminated*. The victory screen shows the ranking of each player along with various stats such as amount of damage dealt, highest combo, etc...
