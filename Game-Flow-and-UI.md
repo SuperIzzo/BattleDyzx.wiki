@@ -63,13 +63,13 @@ The RPM meter widget shows:
 
 The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
 
+[[/images/hud-mock.png|HUD Mock]]
+
 ### Examples
 
 <details><summary><i>Super Smash Bros</i></summary>
 [[https://www.smashbros.com/wii/en_us/gamemode/various/images/various15/various15_071127b-l.jpg|Marvel Vs Capcom Infinite Stage Select|width=600px]]
 </details>
-
-[[/images/hud-mock.png|HUD Mock]]
 
 ## Pause Menu
 
