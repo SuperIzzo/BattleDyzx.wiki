@@ -68,7 +68,11 @@ The player arrow indicate which player controls which dyzk on the screen (or in 
 ### Examples
 
 <details><summary><i>Super Smash Bros</i></summary>
-[[https://www.smashbros.com/wii/en_us/gamemode/various/images/various15/various15_071127b-l.jpg|Marvel Vs Capcom Infinite Stage Select|width=600px]]
+[[https://www.smashbros.com/wii/en_us/gamemode/various/images/various15/various15_071127b-l.jpg|Super Smash Bros HUD|width=600px]]
+</details>
+
+<details><summary><i>Beyblade VForce (for Gamecube)</i></summary>
+[[https://s.uvlist.net/l/y2011/03/82086.jpg|Beyblade VForce (for Gamecube)|width=600px]]
 </details>
 
 ## Pause Menu
