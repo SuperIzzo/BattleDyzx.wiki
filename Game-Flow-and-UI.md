@@ -24,7 +24,7 @@ All players get assigned to random initially.
 [[/images/dyzk-select-mock.png|Dyzk Select Screen Mock]]
 
 ### Examples
-<details><summary><i>Super Smash Brothers</i></summary>
+<details><summary><i>Super Smash Bros</i></summary>
 [[https://static.wikia.nocookie.net/ssb/images/8/8a/Character_select_screen.png|Smash Character Select|width=600px]]
 </details>
 <details><summary><i>Marvel Ultimate Alliance 3</i></summary>
@@ -63,6 +63,11 @@ The RPM meter widget shows:
 
 The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
 
+### Examples
+
+<details><summary><i>Super Smash Bros</i></summary>
+[[https://www.smashbros.com/wii/en_us/gamemode/various/images/various15/various15_071127b-l.jpg|Marvel Vs Capcom Infinite Stage Select|width=600px]]
+</details>
 
 [[/images/hud-mock.png|HUD Mock]]
 
