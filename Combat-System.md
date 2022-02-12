@@ -22,12 +22,15 @@ The mechanics of hitting are dependent on a few quantities:
 [[/images/dyzk-hit-vectors.png|Dyzk Hit Vectors|width=300px]]
 
 For simplicity we'll look at knockback and RPM damage separately, even though they result from the same quantities.
+An example (complicated) model can be found [[here|https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua]].
 
 ## Knockback
 
 The rules that govern knockback are as follows:
 * Heavier dyzx apply greater knockback
+* Heavier dyzx receive less knockback
 * Faster moving dyzx apply greater knock
+* Faster moving dyzx may receive less knockback (cushion the damage) if facing the impact point
 * Dyzx that are pushing control towards the hit receive lower knockback
 * Dyzx that are pushing control away from the hit receive higher knockback
 * Dyzx that are moving towards the hit receive lower knockback
@@ -40,6 +43,13 @@ The rules that govern knockback are as follows:
   * hitting head on is a direct strike - it applies most knockback
   * hitting the tangent of a dyzk is a slash - minimal knockack (higher RPM damage)
 
+## RPM Damage
 
-
-An example (complicated) model can be found [[here|https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua]].
+RPM is determined by the following:
+* High saw factor deals more RPM damage
+* Dyzx with lower saw receive less RPM damage
+* Heavier dyzx deal more RPM damage
+* Faster moving dyzx apply more damage
+* Damage depends on the angle between the attacking dyzx motion vector and the hit normal
+  * hitting head on applies less RPM damage
+  * hitting the tangent of a dyzk is a slash - much higher RPM damage
