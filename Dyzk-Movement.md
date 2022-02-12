@@ -1,0 +1,1 @@
+Dyzk movement is "floaty". Players directly manipulate the force that drives the dyzk, but the movement of the dyzk is a combination of all forces acting on it. A great factor in movement is gravity, or more specifically environmental slopes.
