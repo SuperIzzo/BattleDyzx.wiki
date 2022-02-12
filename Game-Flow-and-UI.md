@@ -86,3 +86,9 @@ There may be multiple modes in the future, but for one we have - free for all el
 
 ### Victory Screen
 The victory screens comes at the end once a winner has been determined or all human players have been eliminated*. The victory screen shows the ranking of each player along with various stats such as amount of damage dealt, highest combo, etc...
+
+### Examples
+<details><summary><i>Super Smash Bros</i></summary>
+[[https://i.imgur.com/uSVT6ir.jpg|Super Smash Bros Victory Screen|width=600px]]
+</details>
+
