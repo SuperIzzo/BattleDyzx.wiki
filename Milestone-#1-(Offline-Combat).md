@@ -12,7 +12,14 @@ This milestone will however include:
 
 # [[Game Flow and UI]]
 
+* Main Menu
+* Dyzk Select UI
+* Free-for-all elimination game mode
+* Pause menu
+
 # [[Controls]]
+
+
 
 # [[Combat System]]
 
