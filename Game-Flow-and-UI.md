@@ -89,6 +89,6 @@ The victory screens comes at the end once a winner has been determined or all hu
 
 ### Examples
 <details><summary><i>Super Smash Bros</i></summary>
-[[https://external-preview.redd.it/PHLLAi56kaILwgrAZwyF25SMKyuX1TyF96joiDTOMvU.jpg?auto=webp&s=f6840ab6eccdfe76af156cac13826c3fd2109a05|Super Smash Bros Victory Screen|width=600px]]
+[[https://user-images.githubusercontent.com/2572547/153719080-f6a1b180-7876-4813-9e74-b7e65fd49c15.png|Super Smash Bros Victory Screen|width=600px]]
 </details>
 
