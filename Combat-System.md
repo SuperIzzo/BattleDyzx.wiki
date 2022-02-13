@@ -24,6 +24,22 @@ The mechanics of hitting are dependent on a few quantities:
 For simplicity we'll look at knockback and RPM damage separately, even though they result from the same quantities.
 An example (complicated) model can be found [[here|https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua]].
 
+## Scenarios
+
+There are a few scenarios that can occur when two dyzx hit. Collision resolution highly depends on the current velocity of the dyzx at the time of the hit. This is not an exhaustive list of all possible hits, but it's meant to guide the design of the mathematics that will resolve more complex cases.
+
+[[/images/dyzk-collisions.png|Dyzk Collision Scenariors]]
+
+|    | Name          | Description                                                                                                           |
+|----|---------------|-----------------------------------------------------------------------------------------------------------------------|
+| a) | Critical Hit  | White takes serious RPM damage and is flung away from the impact; black takes minimal RPM damage and no knockback.    |
+| b) | Clash         | Minimal knockback for both dyzx; Both dyzx exchange some RPM damage; if both push they start dogfighting*.            |
+| c) | Strong Hit    | White takes sizable RPM damage and is knocked back; black receives back RPM damage and minimal knockback.             |
+| d) | Back Slash    | White receives RPM damage, almost no knockback for either dyzk.                                                       |
+| e) | Slash         | Both dyzx exchange sizable RPM damage, almost no knockback for either dyzk.                                           |
+
+*dogfighting occurs when both dyzx are locked into a grind against each other, when that happens they circle around the collision point and exchange RPM damage repeatedly, until one decides to move away.
+
 ## Knockback
 
 The rules that govern knockback are as follows:
