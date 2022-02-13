@@ -8,21 +8,21 @@ In a nutshell, the faster you smash into someone the more damage, the heavier yo
 
 Damage is expressed in two ways - RPM reduction and knockback. And there are two ways to defeat an opponent respectively - stop them from spinning or knock them out of the arena. Every collision is a "hit" and everyone involved take damage. But there are good ways and bad ways to hit.
 
-The mechanics of hitting are dependent on a few quantities:
+The mechanics of hitting explained later are dependent on a few quantities:
+
+[[/images/dyzk-hit-vectors.png|Dyzk Hit Vectors|width=300px]]
 
 * Movement direction
 * Control direction
-* Hit normal
+* Hit normal (aka direction to impact)
 * Dyzk weight ratio
 * Speed
 * Dyzk balance
 * RPM and spin direction (i.e. angular velocity)
 * Spikiness (or saw factor)
 
-[[/images/dyzk-hit-vectors.png|Dyzk Hit Vectors|width=300px]]
-
-For simplicity we'll look at knockback and RPM damage separately, even though they result from the same quantities.
-An example (complicated) model can be found [[here|https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua]].
+We'll look at a couple of example scenarios and a few concepts then for more clarity we'll look at knockback and RPM damage separately.
+An example (complicated) model implementation can be found [[here|https://github.com/SuperIzzo/TopWar/blob/SP-SimpleNetworking/src/model/DyzkModel.lua]].
 
 ## Scenarios
 
