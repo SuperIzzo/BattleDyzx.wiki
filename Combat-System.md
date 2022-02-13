@@ -34,7 +34,7 @@ There are a few scenarios that can occur when two dyzx hit. Collision resolution
 |----|---------------|-----------------------------------------------------------------------------------------------------------------------|
 | a) | Critical Hit  | White takes serious RPM damage and is flung away from the impact; black takes minimal RPM damage and no knockback.    |
 | b) | Clash         | Minimal knockback for both dyzx; Both dyzx exchange some RPM damage; if both push they start dogfighting*.            |
-| c) | Hit v Slash   | White takes sizable RPM damage and is knocked back; black receives back RPM damage and minimal knockback.             |
+| c) | Hit v Slash   | White takes some RPM damage and is knocked back; black receives back RPM damage and minimal knockback.                |
 | d) | Back Slash    | White receives RPM damage, almost no knockback for either dyzk.                                                       |
 | e) | Slash         | Both dyzx exchange sizable RPM damage, almost no knockback for either dyzk.                                           |
 
