@@ -52,7 +52,6 @@ The rules that govern knockback are as follows:
 * Heavier dyzx apply greater knockback
 * Heavier dyzx receive less knockback
 * Faster moving dyzx apply greater knock
-* Faster moving dyzx may receive less knockback (cushion the damage) if facing the impact point
 * Dyzx that are pushing control towards the hit receive lower knockback
 * Dyzx that are pushing control away from the hit receive higher knockback
 * Dyzx that are moving towards the hit receive lower knockback
@@ -75,3 +74,5 @@ RPM is determined by the following:
 * Damage depends on the angle between the attacking dyzx motion vector and the hit normal
   * hitting head on applies less RPM damage
   * hitting the tangent of a dyzk is a slash - much higher RPM damage
+
+In addition RPM is lost over time at a constant rate. Disbalanced dyzx lose RPM faster (due to precession).
