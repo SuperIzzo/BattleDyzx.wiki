@@ -54,6 +54,7 @@ The rules that govern knockback are as follows:
 * Faster moving dyzx apply greater knock
 * Dyzx that are pushing control towards the hit receive lower knockback
 * Dyzx that are pushing control away from the hit receive higher knockback
+* dyzx that are pushing control away from the hit can partially control the direction of the knockback
 * Dyzx that are moving towards the hit receive lower knockback
 * Dyzx that are moving away from the hit receive higher knockback
 * If the two dyzx have the same spin knockback in increased for both
