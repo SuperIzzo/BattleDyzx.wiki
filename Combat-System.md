@@ -46,6 +46,12 @@ There are a few scenarios that can occur when two dyzx hit. Collision resolution
 
 How much damage you take is partially dependant on which way you're controlling the dyzk relative to the hit, simply put pushing directly towards the impact cushions the knockback and the RPM damage. This is only effective within certain angle (forming an arc) and the effectiveness tampers off at the edges of the arc.
 
+## Control Knockback Direction
+
+[[/images/dyzk-control-knockback.png|Dyzk Control Knockback Direction]]
+
+Dyzx pushing control away from the hit can control the direction of the knockback to a certain degree (1/2 of the direction is tacken from the control vector) of course that also means taking higher knockback force.
+
 ## Knockback
 
 The rules that govern knockback are as follows:
