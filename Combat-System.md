@@ -70,6 +70,9 @@ The rules that govern knockback are as follows:
 * Knockback depends on the angle between the "attacking" dyzx motion vector and the hit normal
   * hitting head on is a direct strike - it applies most knockback
   * hitting the tangent of a dyzk is a slash - minimal knockack (higher RPM damage)
+* Knockback is affected by the spinning of the dyzx (tangential force)
+  * The faster the dyzk is spinning the bigger the tangential force in the direction of the spin is
+  * If the linear knockback force is small, dyzx with same spin can lock up spinning against each other
 
 ## RPM Damage
 
