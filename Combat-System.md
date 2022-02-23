@@ -4,6 +4,8 @@ Battle dyzx uses a physics based combat system (naturally as we model spinning t
 
 In a nutshell, the faster you smash into someone the more damage, the heavier you smash into someone the more damage, the faster you spin the more damage, you get the idea. If you haven't already might be a good idea to read [[Dyzk Physics]] first and come back here after.
 
+The goal of the combat mechanics is to provide players with interesting choices how to attack and defend. The most basic action you can perform in the game is to bump your dyzk into another, the nuances of how you perform that bump, i.e. how much you accelerate, what direction you come from, what direction the opponent is going, how long you keep pushing into the other dyzk, etc, lead to different outcomes and provides players with a big toolkit of meaningful choices how to attack and also respond. This is why next we take a look at hitting. 
+
 # Taking a hit
 
 Damage is expressed in two ways - RPM reduction and knockback. And there are two ways to defeat an opponent respectively - stop them from spinning or knock them out of the arena. Every collision is a "hit" and everyone involved take damage. But there are good ways and bad ways to hit.
