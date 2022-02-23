@@ -4,7 +4,7 @@ Player colors - red, blue, green, yellow
 
 Direction arrow - every action should have immediate feedback, if moving is slow, there should be visual indication
 
-Early feedback was that there's not much to do out of combat. Another problem I had in previous version was abilities had individual cooldowns which made it difficult to track, one possible solution to both of these issues is have the player gain energy by doing something (e.g. collect stuff) 
+Early feedback was that there's not much to do out of combat / there was no reason to engage in combat either. Another problem I had in previous version was abilities had individual cooldowns which made it difficult to track, one possible solution to both of these issues is have the player gain energy by doing something (e.g. collect stuff) 
 
 # Production
 
