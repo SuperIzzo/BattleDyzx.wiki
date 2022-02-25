@@ -13,3 +13,9 @@ Milestones - Each milestone focuses on 1 key feature and everything else is brou
 Arenas - push new arenas and stage select ui to a future milestone to keep the scope of M1 small. There will be a bunch of new related code tasks such as arena collision and jumping.
 
 Unit testing to compensate for QA. 
+
+# Procedural Dyzk Generation
+
+GAN is a no go - too complicated, questional results.
+
+A better way to generate dyzk images could be to use vector graphics defined in polar coordinates, the image description could even be in vector only rasterised for rendering and calculations.
