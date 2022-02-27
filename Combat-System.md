@@ -4,6 +4,8 @@ Battle dyzx uses a physics based combat system (naturally as we model spinning t
 
 In a nutshell, the faster you smash into someone the more damage, the heavier you smash into someone the more damage, the faster you spin the more damage, you get the idea. If you haven't already might be a good idea to read [[Dyzk Physics]] first and come back here after.
 
+The goal of the combat mechanics is to provide players with interesting choices how to attack and defend. The most basic action you can perform in the game is to bump your dyzk into another, the nuances of how you perform that bump, i.e. how much you accelerate, what direction you come from, what direction the opponent is going, how long you keep pushing into the other dyzk, etc, lead to different outcomes and provides players with a big toolkit of meaningful choices how to attack and also respond. This is why next we take a look at hitting. 
+
 # Taking a hit
 
 Damage is expressed in two ways - RPM reduction and knockback. And there are two ways to defeat an opponent respectively - stop them from spinning or knock them out of the arena. Every collision is a "hit" and everyone involved take damage. But there are good ways and bad ways to hit.
@@ -46,6 +48,12 @@ There are a few scenarios that can occur when two dyzx hit. Collision resolution
 
 How much damage you take is partially dependant on which way you're controlling the dyzk relative to the hit, simply put pushing directly towards the impact cushions the knockback and the RPM damage. This is only effective within certain angle (forming an arc) and the effectiveness tampers off at the edges of the arc.
 
+## Control Knockback Direction
+
+[[/images/dyzk-control-knockback.png|Dyzk Control Knockback Direction]]
+
+Dyzx pushing control away from the hit can control the direction of the knockback to a certain degree (1/2 of the direction is tacken from the control vector) of course that also means taking higher knockback force.
+
 ## Knockback
 
 The rules that govern knockback are as follows:
@@ -64,6 +72,9 @@ The rules that govern knockback are as follows:
 * Knockback depends on the angle between the "attacking" dyzx motion vector and the hit normal
   * hitting head on is a direct strike - it applies most knockback
   * hitting the tangent of a dyzk is a slash - minimal knockack (higher RPM damage)
+* Knockback is affected by the spinning of the dyzx (tangential force)
+  * The faster the dyzk is spinning the bigger the tangential force in the direction of the spin is
+  * If the linear knockback force is small, dyzx with same spin can lock up spinning against each other
 
 ## RPM Damage
 
