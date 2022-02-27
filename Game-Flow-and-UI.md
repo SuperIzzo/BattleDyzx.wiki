@@ -73,7 +73,7 @@ The recent damage indicates collision damage from the most recent attacks. The r
 
 The RPM bar can also be styled as a ring which fits the theme better also allows for one more piece of information - the direction of the spin can match the direction of the bar.
 
-[[/images/rpm-bar-circular.png|RPM Circular Bar|width=400px]]
+[[/images/rpm-bar-circular.png|RPM Circular Bar|width=300px]]
 
 The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
 
