@@ -56,7 +56,7 @@ This menu allows selecting an arena from the list of available ones, it is only 
 
 [[/images/hud-mock.png|HUD Mock]]
 
-The HUD 2 pieces of HUD we need for free-to-all are the meter widget and a player arrow only.
+The 3 pieces of HUD we need for free-to-all are the meter widget, player arrow only and control direction arrow.
 The RPM meter widget shows:
 * The player's dyzk (non-spinning?)
 * Player Id (P1/P2/CPU/etc...)
@@ -76,6 +76,16 @@ The RPM bar can also be styled as a ring which fits the theme better also allows
 [[/images/rpm-bar-circular.png|RPM Circular Bar|width=300px]]
 
 The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
+
+### Player Arrow
+
+The player arrow has 2 functions (there's 2 of them actually).
+1. Indicate which player is which (color + label)
+2. Indicate which direction the player is pushing control towards
+
+[[/images/player-arrows.png|Player Arrows|width=300px]]
+
+When the player is not controlling the dyzk the arrow is a triangle pointing down with the label above the player's dyzk. When the dyzk is being controlled the arrow rotates in the direction of the input and also changes size according to the strength of the input (when using gamepad stick).
 
 ### Examples
 
