@@ -66,13 +66,13 @@ The RPM meter widget shows:
 ### RPM bar 
 
 The RPM bar is basically an HP bar that shows remaining RPM.
-[[/images/rpm-bar.png|RPM Bar]]
+[[/images/rpm-bar.png|RPM Bar|width=500px]]
 
 The recent damage indicates collision damage from the most recent attacks. The recent damage resets after 3 seconds of no damage. Note that RPM gradually decreases over time - that does not reset the counter, also recent damage is anchored to the RPM before damage started (so right side of the dark red portion of the bar does not move).
 
 The RPM bar can also be styled as a ring which fits the theme better also allows for one more piece of information - the direction of the spin can match the direction of the bar.
 
-[[/images/rpm-bar-circular.png|RPM Circular Bar]]
+[[/images/rpm-bar-circular.png|RPM Circular Bar|width=500px]]
 
 The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
 
