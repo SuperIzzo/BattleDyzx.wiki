@@ -1,5 +1,3 @@
-Draft [Design combat #2](https://github.com/SuperIzzo/BattleDyzx/issues/2)
-
 Battle dyzx uses a physics based combat system (naturally as we model spinning tops combat). We take some liberty interpreting the laws of nature but more or less try to make intuitive sense. Specific formulas and rules may change over time, this document is meant to guide through how the choices behind the numbers and equations are made. Ok, so how does it work?
 
 In a nutshell, the faster you smash into someone the more damage, the heavier you smash into someone the more damage, the faster you spin the more damage, you get the idea. If you haven't already might be a good idea to read [[Dyzk Physics]] first and come back here after.
