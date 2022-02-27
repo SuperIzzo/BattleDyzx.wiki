@@ -54,16 +54,27 @@ This menu allows selecting an arena from the list of available ones, it is only 
 
 ## HUD
 
+[[/images/hud-mock.png|HUD Mock]]
+
 The HUD 2 pieces of HUD we need for free-to-all are the meter widget and a player arrow only.
 The RPM meter widget shows:
 * The player's dyzk (non-spinning?)
 * Player Id (P1/P2/CPU/etc...)
 * The current RPM
-* Recent damage to the RPM (in the form of particles and/or flashing)
+* Recent damage to the RPM (in the form of particles, flashing and/or bar damage segment)
+
+### RPM bar 
+
+The RPM bar is basically an HP bar that shows remaining RPM.
+[[/images/rpm-bar.png|RPM Bar]]
+
+The recent damage indicates collision damage from the most recent attacks. The recent damage resets after 3 seconds of no damage. Note that RPM gradually decreases over time - that does not reset the counter, also recent damage is anchored to the RPM before damage started (so right side of the dark red portion of the bar does not move).
+
+The RPM bar can also be styled as a ring which fits the theme better also allows for one more piece of information - the direction of the spin can match the direction of the bar.
+
+[[/images/rpm-bar-circular.png|RPM Circular Bar]]
 
 The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
-
-[[/images/hud-mock.png|HUD Mock]]
 
 ### Examples
 
