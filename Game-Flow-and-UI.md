@@ -66,7 +66,8 @@ The RPM meter widget shows:
 ### RPM bar 
 
 The RPM bar is basically an HP bar that shows remaining RPM.
-[[/images/rpm-bar.png|RPM Bar|width=400px]]
+
+[[/images/rpm-bar.png|RPM Bar|width=500px]]
 
 The recent damage indicates collision damage from the most recent attacks. The recent damage resets after 3 seconds of no damage. Note that RPM gradually decreases over time - that does not reset the counter, also recent damage is anchored to the RPM before damage started (so right side of the dark red portion of the bar does not move).
 
