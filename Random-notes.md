@@ -18,4 +18,10 @@ Unit testing to compensate for QA.
 
 GAN is a no go - too complicated, questional results.
 
-A better way to generate dyzk images could be to use vector graphics defined in polar coordinates, the image description could even be in vector only rasterised for rendering and calculations. Dyzx need to be radially symmetric the symmetry mode could be a part of the description (n repetitions, optional mirroring) 
+A better way to generate dyzk images could be to use vector graphics defined in polar coordinates, the image description could even be in vector only rasterised for rendering and calculations. Dyzx need to be radially symmetric the symmetry mode could be a part of the description (n repetitions, optional mirroring)
+
+# Theme
+
+I've always wanted to theme the game as modern day ghetto and maybe a bit futuristic tech. I.e. graffiti, street art, concrete and bricks for the ghetto part, shiny metal, neon electric for the tech.
+
+In that vein I want dyzx to be spinning drones.
