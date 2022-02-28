@@ -24,4 +24,4 @@ A better way to generate dyzk images could be to use vector graphics defined in 
 
 I've always wanted to theme the game as modern day ghetto and maybe a bit futuristic tech. I.e. graffiti, street art, concrete and bricks for the ghetto part, shiny metal, neon electric for the tech.
 
-In that vein I want dyzx to be spinning drones.
+In that vein I want dyzx to be spinning drones. Which supports other ideas like drones being AI controlled, or using dynamo to charge energe. 
