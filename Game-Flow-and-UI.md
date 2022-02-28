@@ -77,6 +77,8 @@ The RPM bar can also be styled as a ring which fits the theme better also allows
 
 The player arrow indicate which player controls which dyzk on the screen (or in very specific cases off screen).
 
+Notes: the 4 bars being in 4 corners was a terrible idea, information is too scattered and difficult to scan. Keeping the symmetry made it harder to read. I'll put it on the top of the screen all facing the same way (with regards to spin). 
+
 ### Player Arrow
 
 The player arrow has 2 functions (there's 2 of them actually).
