@@ -17,3 +17,17 @@ The obvious choice for representing this is a gauge (e.g. health bar, speedomete
 * should it display a scale?
 * should it be a bar an arc a circle?
 * what else could it display?
+
+# TODO: explain better
+
+* No numbers, exact numbers are irrelevant (it doesn't matter how much total RPM and how much damage because damage is relative, total RPM is not a good metric because dyzx have difference "defense")
+
+* No scale, same reason, the exact scale doesn't matter because the damage depends on the attacker and receiver stats, lower max RPM only means dyzk loses higher percentage of their RPM over time, it's not the full picture for combat because lower max RPM corelates to higher mass (and thus higher defense)
+
+* Direction - I dabbled with that, not a good idea, if shown it needs to be some other way
+
+* After testing circles, I'm more inclined to do bars - simpler, easier to read/scan, easier to teach
+
+* I tried diegetic UX, putting the meters on the dyzx is bad idea, dyzx move too fast, UI slapped on them is difficult to read. Much better when statically on the screen. 
+
+* Widgets clustered together rather than spread apart - 4 corners are tough, much better when the meters are close to each other - a quick glimpse up or down as opposed to 4 looks in the corners. Personally I find bars at the bottom side of the screen easier for some reason.
