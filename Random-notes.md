@@ -24,4 +24,8 @@ A better way to generate dyzk images could be to use vector graphics defined in 
 
 I've always wanted to theme the game as modern day ghetto and maybe a bit futuristic tech. I.e. graffiti, street art, concrete and bricks for the ghetto part, shiny metal, neon electric for the tech.
 
-In that vein I want dyzx to be spinning drones. Which supports other ideas like drones being AI controlled, or using dynamo to charge energe. 
+In that vein I want dyzx to be spinning drones. Which supports other ideas like drones being AI controlled, or using dynamo to charge energe.
+
+# Macro Mapping
+
+The movement is just based on a stick, however abilities don't have strict mapping, each dyzk will have 2-4 arbitrary abilities (decisions in progress), so it would be nice of me to allow players to map them to whatever buttons they want. Let's call that step 2 (step one is getting the abilities in). What would be even better is to allow mapping buttons to a combination of actions, and even better than that is to map buttons to a timed sequences of actions which can her recorded in slow mo. This came out of consideration for accessibility and resulted into thoughts about programmable dyzx. You can have the 2-4 face buttons be just the abilities and all remaining buttons be special attacks, secret techniques etc. this opens other possibilities too where abilities can have multiple viable variations and players can use them however they like. 
