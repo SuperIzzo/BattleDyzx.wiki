@@ -12,6 +12,8 @@ Early feedback was that there's not much to do out of combat / (there was no rea
 
 * Simple interfaces, complex simulations - a variant of easy to learn hard to master (which is always good to have in general). Simple interfaces refers to UI, UX, controls (HCI in general) - information presented to the player should always be distilled and in the most useful representation possible. If something doesn't matter or is only relevant seldomly - hide it. Likewise controls should be simple 1 stick + 2-4 face buttons should be all you need. Feedback should be plentiful. Complex simulations is the innerworkings of the game, whether that is interactions between objects or systems, internal state or something else. Note that complex is not the same as complicated, ideally we should strive for elegant design, but allow for complexity in the rules. The end result is simple actions (verbs) have nuanced complex outcomes and both players can use simple inputs to drive complex systems in a contest. This pattern works well for multiplayer because the information sent between server and clients is simple too, but all complicated gameplay calculations are done on the server.
 
+* Epic and fun - always focus on what makes the game more fun. It's about dynamic battles, clashes, zooming around and delivering powerful blows to the opponent. Make those things feel great, fun and game feel go hand in hand although not being the same thing. If the game has interesting mechanics but doesn't feel good it won't be fun.
+
 
 # Production
 
