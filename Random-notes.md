@@ -4,7 +4,14 @@ Player colors - red, blue, green, yellow
 
 Direction arrow - every action should have immediate feedback, if moving is slow, there should be visual indication
 
-Early feedback was that there's not much to do out of combat / (there was no reason to engage in combat either). Another problem I had in previous version was abilities had individual cooldowns which made it difficult to track, one possible solution to both of these issues is have the player gain energy by doing something (e.g. collect stuff) 
+Early feedback was that there's not much to do out of combat / (there was no reason to engage in combat either). Another problem I had in previous version was abilities had individual cooldowns which made it difficult to track, one possible solution to both of these issues is have the player gain energy by doing something (e.g. collect stuff)
+
+# Design Pilars
+
+* Player expression through gameplay creativity - players should be able to customise aspects of the game to express their own personal style. Whether that's creating or finding their own dyzx, customising its abilities, or just tweaking their own profile. The game should provide players with the tools to be creative and that creativity feeds into gameplay... This is similar to how constructed decks in a TCG work. This also fuels exploration - discovering game elements from different pieces one bit at a time. Part of this toolbox is of course limitations - giving you only some parts, or imposing restrictions on how things fit together. 
+
+* Simple interfaces, complex simulations - a variant of easy to learn hard to master (which is always good to have in general). Simple interfaces refers to UI, UX, controls (HCI in general) - information presented to the player should always be distilled and in the most useful representation possible. If something doesn't matter or is only relevant seldomly - hide it. Likewise controls should be simple 1 stick + 2-4 face buttons should be all you need. Feedback should be plentiful. Complex simulations is the innerworkings of the game, whether that is interactions between objects or systems, internal state or something else. Note that complex is not the same as complicated, ideally we should strive for elegant design, but allow for complexity in the rules. This pattern works well for multiplayer because the information sent between server and clients is simple too, but all complicated gameplay calculations are done on the server.
+
 
 # Production
 
